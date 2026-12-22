@@ -92,4 +92,3 @@ To check for overfitting, the strategy was tested on three distinct regimes it w
 3.  **Whipsaw is the enemy.** 115 trades is too many. The next improvement is a confirmation filter (e.g., require price to stay above MA50 for 2 days before entering) to reduce false signals.
 4.  **Sharpe < Buy & Hold means no free lunch.** The strategy reduces absolute risk, but does not improve risk-adjusted return over the full period. Reporting this honestly is essential.
 
-## Project Structure
